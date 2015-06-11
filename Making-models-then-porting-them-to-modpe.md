@@ -1,0 +1,2 @@
+You can just go ahead and [Download](techne.zeux.me/download) Techne and start to create your model play around with it and create the model you want to use for your mod.
+Now you can go in the easy way or go the not so easy way, the way I recommend if its your first model is to learn it the not so easy way, But if you just want to go ahead and start to create models for your mod then use the easy way, which is to [Download This](http://www.minecraftforum.net/forums/minecraft-pocket-edition/mcpe-mods-tools/2416025-technepe-porter-by-anti-1-1-0-make-as-many-custom) .
